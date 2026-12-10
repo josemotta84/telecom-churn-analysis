@@ -44,7 +44,7 @@ pip install -r requirements.txt
 jupyter notebook Entrega_Guia_2.ipynb
 ```
 
-The notebook narrative is in Spanish; code and outputs are left as originally run. `Entrega_Guia_2.html` is a static export with all outputs.
+The notebook narrative is in Spanish; code and outputs are left as originally run.
 
 ## Stack
 
